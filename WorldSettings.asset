@@ -1,0 +1,322 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13d44df60146e7543b324cd1bbb62db5, type: 3}
+  m_Name: WorldSettings
+  m_EditorClassIdentifier: 
+  worldWidth: 150
+  worldHeight: 130
+  worldSeed: 758802010
+  topCellNames:
+  - hotIslandShallowOcean
+  - warmIslandShallowOcean
+  - coldIslandShallowOcean
+  - deepOcean
+  - shallowOcean
+  - frozenOcean
+  - snow
+  - warmIslandDeepOcean
+  - coldIslandDeepOcean
+  - tundra
+  - taiga
+  - forest
+  - steppe
+  - swamp
+  - savanna
+  - desert
+  - semidesert
+  - oasis
+  - hillySnow
+  - hillyTundra
+  - hillyTaiga
+  - hillySteppe
+  - hillySavanna
+  - hillyDesert
+  - hillySemidesert
+  - rainforest
+  - hillyForest
+  - hillyRainforest
+  - geothermal
+  - mountain
+  - volcano
+  - hotIslandDeepOcean
+  - coldFjord
+  - frozenFjord
+  - islandFrozenOcean
+  - lakeSnow
+  - lakeWarm
+  - lakeSavanna
+  - lakeCold
+  - lakeRainforest
+  - desertGreen
+  - hillyDesertGreen
+  - driedLake
+  - desertedIslandDeepOcean
+  - desertedIslandShallowOcean
+  downCellNames:
+  - deepOcean
+  - shallowOcean
+  - frozenOcean
+  - snow
+  - tundra
+  - forest
+  - taiga
+  - steppe
+  - swamp
+  - savanna
+  - desert
+  - semidesert
+  - oasis
+  - rainforest
+  - geothermal
+  - mountain
+  - volcano
+  - hillySnow
+  - hillyTundra
+  - hillyTaiga
+  - hillyForest
+  - hillySteppe
+  - hillySavanna
+  - hillyDesert
+  - hillySemidesert
+  - hillyRainforest
+  - hotIslandDeepOcean
+  - warmIslandDeepOcean
+  - coldIslandDeepOcean
+  - hotIslandShallowOcean
+  - warmIslandShallowOcean
+  - coldIslandShallowOcean
+  - coldFjord
+  - frozenFjord
+  - islandFrozenOcean
+  - lakeSnow
+  - lakeCold
+  - lakeWarm
+  - lakeSavanna
+  - lakeRainforest
+  - desertGreen
+  - hillyDesertGreen
+  - driedLake
+  - desertedIslandShallowOcean
+  - desertedIslandDeepOcean
+  topCellSprites:
+  - {fileID: 21300000, guid: 9047671483787e349b14fc944a736014, type: 3}
+  - {fileID: 21300000, guid: 2a8d00f6fe5799b488cb944db4d1a0e9, type: 3}
+  - {fileID: 21300000, guid: 4c0cf5b96b5c32a42b5ffedce7d6e9cd, type: 3}
+  - {fileID: 21300000, guid: 7219b797d4ab1954db7c25c0cabf14ce, type: 3}
+  - {fileID: 21300000, guid: 2d64906b6218416478c68b36715bca57, type: 3}
+  - {fileID: 21300000, guid: 9271b3169035b1d438fa2f5cc2c1e303, type: 3}
+  - {fileID: 21300000, guid: 2e6689c8627e2204b8de3a1492a8f8e0, type: 3}
+  - {fileID: 21300000, guid: e1737565d6ffe094d9ce69ee411425e0, type: 3}
+  - {fileID: 21300000, guid: f756a99b21bd9514ca25bf497e2b2451, type: 3}
+  - {fileID: 21300000, guid: d8dd86535db782040abac8feb7f95a7a, type: 3}
+  - {fileID: 21300000, guid: 1a6bf1ffe837e73419a93db6c4d64feb, type: 3}
+  - {fileID: 21300000, guid: 0dfe63e257ba4c34d8f8ec2d1373c1d0, type: 3}
+  - {fileID: 21300000, guid: f11148183d554144793c967fb741dca9, type: 3}
+  - {fileID: 21300000, guid: 576a7eb7553106744879bafe3fea65bb, type: 3}
+  - {fileID: 21300000, guid: 52c7b8019f3161d4985118ff6d841653, type: 3}
+  - {fileID: 21300000, guid: ca32798f1ac645048af4868dd7f49713, type: 3}
+  - {fileID: 21300000, guid: 1ec6660fbeb738b4baf5675117ea26b2, type: 3}
+  - {fileID: 21300000, guid: a76336d54f8cbcb428481acefe8e503f, type: 3}
+  - {fileID: 21300000, guid: 9950c0b774f5dc142ac261332d053aa2, type: 3}
+  - {fileID: 21300000, guid: 80ad29a15a70a6c4caf872ffa9f30a99, type: 3}
+  - {fileID: 21300000, guid: d251641998fefb2449313f6df6eee0d6, type: 3}
+  - {fileID: 21300000, guid: 2b6acd09123f25741b139a29a514d1ba, type: 3}
+  - {fileID: 21300000, guid: 79a40d175deeebc4d8fc759dfa119587, type: 3}
+  - {fileID: 21300000, guid: b6556a3a7be7a7e499a44481d06dd809, type: 3}
+  - {fileID: 21300000, guid: 8e19eb0951ceeef4aa8768ca2149cf67, type: 3}
+  - {fileID: 21300000, guid: 090af9af4b120a04fb96f57a7eddc543, type: 3}
+  - {fileID: 21300000, guid: 9f2b2f6c26df5df4293f4b1f792b4c6e, type: 3}
+  - {fileID: 21300000, guid: 8ba1c8accd19f8b42b5711ecad8197e7, type: 3}
+  - {fileID: 21300000, guid: 5d8bd953f7e1929478d08b8374f34b6c, type: 3}
+  - {fileID: 21300000, guid: 7fcb3abcc1162d44cbdc3c3e099db0f3, type: 3}
+  - {fileID: 21300000, guid: 8c9af44c6fc3d7e43b4aafa6804e5726, type: 3}
+  - {fileID: 21300000, guid: 3762e57227801c94d989446f9ec3d19c, type: 3}
+  - {fileID: 21300000, guid: 844b3e3514b73c8419120fd2644ecefc, type: 3}
+  - {fileID: 21300000, guid: f3e2719a4d8a79e43b188950710bb089, type: 3}
+  - {fileID: 21300000, guid: 26c29af3c6b2dad479b633977a4c22c9, type: 3}
+  - {fileID: 21300000, guid: 20e7840f8c2bbb047a7c1f9a87a500a5, type: 3}
+  - {fileID: 21300000, guid: 0019c696a52e9bc40b0fa09a3b5ac75c, type: 3}
+  - {fileID: 21300000, guid: 0313877b9a9508d47a3551781813d5ca, type: 3}
+  - {fileID: 21300000, guid: ec5579112eabd704382fe7681f85101b, type: 3}
+  - {fileID: 21300000, guid: 550b42bfe31ec0d49b5e3bab969b0607, type: 3}
+  - {fileID: 21300000, guid: c1cf955de4eaf4146a3b95ea985f8607, type: 3}
+  - {fileID: 21300000, guid: 4633567958e17d942825c4613331610d, type: 3}
+  - {fileID: 21300000, guid: 804e3a3b65dc1af4ebeca31b300f0897, type: 3}
+  - {fileID: 21300000, guid: 9737f3ab84dcb96449e54548f8fe0947, type: 3}
+  - {fileID: 21300000, guid: 33272e3583668b1428ef9ad4c520e8d1, type: 3}
+  downCellSprites:
+  - {fileID: 21300000, guid: 9bb0edae36d51e54d93becbd92b0fba4, type: 3}
+  - {fileID: 21300000, guid: bb008874811cd3042b2a4c914cf0b1d3, type: 3}
+  - {fileID: 21300000, guid: 51e7144d9bda4d84495426e007008223, type: 3}
+  - {fileID: 21300000, guid: 03b91003bc1b35247ae7938afed0b889, type: 3}
+  - {fileID: 21300000, guid: 29b36340fea25c244869c21dcb72033a, type: 3}
+  - {fileID: 21300000, guid: da5b93c870e9bf649906bcb239f86b99, type: 3}
+  - {fileID: 21300000, guid: 7e73d8e044a2aeb4694a540ce2292352, type: 3}
+  - {fileID: 21300000, guid: 2dd31c01f3bded34f8db92eb5ece818a, type: 3}
+  - {fileID: 21300000, guid: 16bb634248779384293b987a9aad2675, type: 3}
+  - {fileID: 21300000, guid: ea41c9f4522dc774792a068cec2b6f26, type: 3}
+  - {fileID: 21300000, guid: ffbf8c13ff518994eaa4e68780cdb174, type: 3}
+  - {fileID: 21300000, guid: 7b09ce08bfba24c46914cd7736c32b2c, type: 3}
+  - {fileID: 21300000, guid: e12d9deb9839d1447a728b564b327544, type: 3}
+  - {fileID: 21300000, guid: f03442d6e67444d4696ed0b7105e92ab, type: 3}
+  - {fileID: 21300000, guid: 0040df09ab598b6488d452f292a09168, type: 3}
+  - {fileID: 21300000, guid: 724aa0f4ce95b7244a646f5bf521ffeb, type: 3}
+  - {fileID: 21300000, guid: 5200c974b0fcb374aab0025ec855365a, type: 3}
+  - {fileID: 21300000, guid: 9e83cba8d2ecbd1438b6834b3d36e282, type: 3}
+  - {fileID: 21300000, guid: 256ba4fdb99068345a608426c8c71a75, type: 3}
+  - {fileID: 21300000, guid: b856ee57c6e1a7742bd21730bfa56154, type: 3}
+  - {fileID: 21300000, guid: 5fb57fc41439a824b9f8d73aab8a8a15, type: 3}
+  - {fileID: 21300000, guid: 8412adb42241f02438ac39082085ee98, type: 3}
+  - {fileID: 21300000, guid: 6d2232f25a5f3d04daedd10bd90b4ea1, type: 3}
+  - {fileID: 21300000, guid: a248d0f007fac8846868784218fd1a2f, type: 3}
+  - {fileID: 21300000, guid: 89b5f729c2015934b8d4a8a0dead284b, type: 3}
+  - {fileID: 21300000, guid: a2e349664ccf6de4bbc81f8e271c209c, type: 3}
+  - {fileID: 21300000, guid: 6b05a0acfdafd2940949c67683da97c5, type: 3}
+  - {fileID: 21300000, guid: ea1956ba9bb1a7d4f8edbd5a0af296da, type: 3}
+  - {fileID: 21300000, guid: 6b29181fe6c511d49ab8f89cf81d27a4, type: 3}
+  - {fileID: 21300000, guid: 03417a91774292445a8eae018ed1017d, type: 3}
+  - {fileID: 21300000, guid: aa63bd2cad87e1644ab3d1bd3b1609af, type: 3}
+  - {fileID: 21300000, guid: a3868982c2eab7a44ab5d518ab13deb5, type: 3}
+  - {fileID: 21300000, guid: 268db812940ddbb4ab346898172751b7, type: 3}
+  - {fileID: 21300000, guid: 1535b47f3ca26de49ba0c23e4d17202d, type: 3}
+  - {fileID: 21300000, guid: d2810f72cd50bc84b906159fd038567a, type: 3}
+  - {fileID: 21300000, guid: 50d8c18cc905a8f44bed7144b2da647d, type: 3}
+  - {fileID: 21300000, guid: a6298c730c58b614aa07a64bcd68ce14, type: 3}
+  - {fileID: 21300000, guid: 9446ac9fb6b0283418707b71d36eb07e, type: 3}
+  - {fileID: 21300000, guid: acb64978fd128bd40ab59e14fb38bc58, type: 3}
+  - {fileID: 21300000, guid: e154638c88ef3e74785edd55d2f5344c, type: 3}
+  - {fileID: 21300000, guid: 4f9231d5730b4d54eaf76b185f096aeb, type: 3}
+  - {fileID: 21300000, guid: ce911da4a4dffd74d8c42723885dc31c, type: 3}
+  - {fileID: 21300000, guid: d1a97c7a075ed984591436862afce667, type: 3}
+  - {fileID: 21300000, guid: 9114c4cb0948517448fe034ea46c324d, type: 3}
+  - {fileID: 21300000, guid: c49bcb04392f24147a51d239b2cb939c, type: 3}
+  waterMapScale: 3
+  waterMapExponent: 1
+  waterDeepLevel: 0.36
+  waterShallowLevel: 0.39
+  secondaryNoiseMultiplier: 2.5
+  lakesMultiplier: 5
+  lakesExponent: 0.5
+  temperatureMapScale: 7
+  temperatureRandomnessDivider: 5
+  coldLevel: 0.15
+  warmLevel: 0.4
+  hotLevel: 0.7
+  temperatureMapExponent: 1
+  desertLevel: 1.1
+  useSecondaryNoiseWater: 0
+  heightMapScale: 8
+  heightMountainsLevel: 0.65
+  heightMountainsOrHillsLevel: 0.45
+  heightHillsLevel: 0.25
+  heightMapExponent: 2
+  biomesMapScale: 20
+  biomesForestLevel: 0.6
+  biomesMiddleLevel: 0.4
+  biomesMapExponent: 1
+  islandChance: 0.01
+  otherThingsChance: 0.5
+  lakesChance: 0.01
+  rareCellsChance: 0.05
+  hillsChance: 0.1
+  riverAppearChance: 0.65
+  distanceBetweenRiversStarts: 6
+  minNewLakeSize: 5
+  maxNewLakeSize: 10
+  topRiversNames:
+  - allSides
+  - frozenAllSides
+  - LeftRightSides
+  - VerticalRightSides
+  - LeftVerticalSides
+  - LeftStart
+  - frozenLeftStart
+  - VerticalStart
+  - RightStart
+  - frozenRightStart
+  - frozenVerticalStart
+  - frozenLeftVerticalSides
+  - frozenVerticalRightSides
+  - frozenLeftRightSides
+  - driedAllSides
+  - driedVerticalRightSides
+  - driedVerticalLeftSides
+  - driedLeftStart
+  - driedRightLeftSides
+  - driedRightStart
+  - driedVerticalStart
+  downRiversNames:
+  - allSides
+  - LeftRightSides
+  - frozenAllSides
+  - LeftVerticalSides
+  - VerticalRightSides
+  - RightStart
+  - frozenRightStart
+  - VerticalStart
+  - LeftStart
+  - frozenLeftStart
+  - frozenVerticalStart
+  - frozenLeftRightSides
+  - frozenVerticalRightSides
+  - frozenLeftVerticalSides
+  - driedRightLeftSides
+  - driedAllSides
+  - driedRightVerticalSides
+  - driedRightStart
+  - driedVerticalLeftSides
+  - driedLeftStart
+  - driedVerticalStart
+  topRiversSprites:
+  - {fileID: 21300000, guid: f206a0d14873e2540aa9c8e011f2f711, type: 3}
+  - {fileID: 21300000, guid: 00349b6c84177154cb33e4628516080f, type: 3}
+  - {fileID: 21300000, guid: be3f8a68aabe20144a9d28b2363e5b33, type: 3}
+  - {fileID: 21300000, guid: 8ae13673c966673468d933062fdd7428, type: 3}
+  - {fileID: 21300000, guid: f41101537b74c494da0f9ca9e12dfd2e, type: 3}
+  - {fileID: 21300000, guid: 8bb5d738216c9314bbebfa2027a17819, type: 3}
+  - {fileID: 21300000, guid: 8c3b7e91a6f065c4e93d60e5a9d567a4, type: 3}
+  - {fileID: 21300000, guid: c921ebb7760a13f429eda5c294a94bb3, type: 3}
+  - {fileID: 21300000, guid: aae62d615d7813d4d949646e2b11f56a, type: 3}
+  - {fileID: 21300000, guid: d59b708c3bdc637449b0d98d2a06c180, type: 3}
+  - {fileID: 21300000, guid: a5a65d02100eda3449eb25eb1e0c3cb5, type: 3}
+  - {fileID: 21300000, guid: fa2471b72231b1b409c3a79f672f4ced, type: 3}
+  - {fileID: 21300000, guid: 4dd67d0f823b150409258e74454a4f8a, type: 3}
+  - {fileID: 21300000, guid: 50ff2d5b1d61ef34289f202552e4a2d9, type: 3}
+  - {fileID: 21300000, guid: 0a0a6aaf3357a834f8a8138d5f03aa1f, type: 3}
+  - {fileID: 21300000, guid: 2adcf2d5bf1980e44bd968a9a089ef5b, type: 3}
+  - {fileID: 21300000, guid: b8b6421c8c16d0a4c887a86d34f5fcde, type: 3}
+  - {fileID: 21300000, guid: b8dca59d21ffa2247b80dfcdec9262b4, type: 3}
+  - {fileID: 21300000, guid: f28aba2e0186aa4469b78db64c22f1e7, type: 3}
+  - {fileID: 21300000, guid: d3b7498e3fd176e47891b53e9c7ce960, type: 3}
+  - {fileID: 21300000, guid: cf9b02505e5174a47a5bf9800c2b8d96, type: 3}
+  downRiversSprites:
+  - {fileID: 21300000, guid: 86a2c9aa9d49d40438ed263bef3c12f2, type: 3}
+  - {fileID: 21300000, guid: 3888564bea69203468b110df1d4481d3, type: 3}
+  - {fileID: 21300000, guid: ed1dfa392d3922340bff06f4445c8d1e, type: 3}
+  - {fileID: 21300000, guid: cf9ea2089f61e2b4d8eb8f0e0dbf8945, type: 3}
+  - {fileID: 21300000, guid: e974e1f2e6445d4429fb8e6be0dd3650, type: 3}
+  - {fileID: 21300000, guid: 70e1ac392df40bd4b92710f8e1eac2ce, type: 3}
+  - {fileID: 21300000, guid: e98a8d0d0f82bf642b794e4c3c536f18, type: 3}
+  - {fileID: 21300000, guid: 1163bfce273dab34f89517d9a2013741, type: 3}
+  - {fileID: 21300000, guid: 7060878df6bf6c242971c5a6355b8edf, type: 3}
+  - {fileID: 21300000, guid: f0715f267f472fb4a8fd9568c0faba40, type: 3}
+  - {fileID: 21300000, guid: 12a19998cf73eaf46baa210c2e07fe09, type: 3}
+  - {fileID: 21300000, guid: b899575ca61a71842963871f34be728b, type: 3}
+  - {fileID: 21300000, guid: d539edf3e080550458bcc5334eb26807, type: 3}
+  - {fileID: 21300000, guid: 48d014d7787a5274581384144cb5b9e7, type: 3}
+  - {fileID: 21300000, guid: 0a4a72fd7b29d4544b6f4c5a6cc14f44, type: 3}
+  - {fileID: 21300000, guid: a3abb04abdcd74348969e04c3e21ab6f, type: 3}
+  - {fileID: 21300000, guid: 128c388c237fc8a48b1cf6f956bf70fa, type: 3}
+  - {fileID: 21300000, guid: 2c8ff3418c9755e47a11e4f75b026a6f, type: 3}
+  - {fileID: 21300000, guid: a7ac5d2e977d86241bfcf92614bbe872, type: 3}
+  - {fileID: 21300000, guid: 32ded0890075f834986566c9711ed613, type: 3}
+  - {fileID: 21300000, guid: d6f7621ecfb10784db14be07c2a7b06e, type: 3}
